@@ -9,7 +9,7 @@ Add the following dependency to your Maven project (Please always use the latest
 <dependency>
   <groupId>de.a9d3.testing</groupId>
   <artifactId>base-test</artifactId>
-  <version>0.0.5</version>
+  <version>1.0.0</version>
 </dependency>
 ```
 
